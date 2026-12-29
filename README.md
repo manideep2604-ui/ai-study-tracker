@@ -1,2 +1,2 @@
-# ai-study-tracker
-AI study &amp; expense tracker for Task 1
+# Ai-study-tracker
+ai study &amp; expense tracker for Task 1
