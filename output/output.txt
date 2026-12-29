@@ -1,0 +1,8 @@
+Command: python main.py add --topic "Python OOP" --hours 1.5 --cost 0
+Output: Added: {'topic': 'Python OOP', 'hours': 1.5, 'cost': 0.0}
+
+Command: python main.py list
+Output: Logs: [{'topic': 'Python OOP', 'hours': 1.5, 'cost': 0.0}]
+
+Command: python main.py summary
+Output: Summary: {'count': 1, 'total_hours': 1.5, 'avg_hours': 1.5, 'total_cost': 0.0, 'unique_topics': ('Python OOP',)}
