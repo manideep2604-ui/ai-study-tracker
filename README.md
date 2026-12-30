@@ -30,9 +30,10 @@ ai-study-tracker/
     ├── storage.py
     ├── analytics.py
     └── service.py
+    
 ```
 
-Task-1 Commands:
+## Task-1 Commands:
 ```bash
 python main.py add --topic "Python OOP" --hours 1.5 --cost 0
 python main.py list
